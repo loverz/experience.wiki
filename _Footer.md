@@ -1,1 +1,1 @@
-苟富贵。。。
+苟富贵。。。invictus maneo
