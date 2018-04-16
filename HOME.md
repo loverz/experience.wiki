@@ -1,4 +1,5 @@
 Welcome to the experience wiki!
 
 all experience here！
-[mobile](/mobile)
+
+[mobile](https://github.com/loverz/experience/wiki/mobile)
